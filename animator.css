@@ -183,10 +183,6 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
 
 /* ── Control panel (sliders, buttons, drawing menu) ───────────────────────── */
 
-.canvas-area {
-  position: relative;
-}
-
 .controls {
   position: absolute;
   top: 12px;
@@ -233,7 +229,7 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   background: #3a3e72;
 }
 
-/* Error message for broken code, shown under the toolbar. */
+/* Error message for broken code, shown at the bottom of the drawing area. */
 .canvas-area .error {
   position: absolute;
   left: 64px;
